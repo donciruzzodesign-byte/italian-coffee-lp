@@ -172,9 +172,7 @@ html{scroll-behavior:auto}
 <!-- ===== 1画面目：ヘッダー ===== -->
 <header class="hero">
 <div class="hero-media">
-<video autoplay muted loop playsinline poster="assets/hero.jpg" aria-hidden="true">
-<source src="assets/hero.mp4" type="video/mp4">
-</video>
+<img src="assets/hero.jpg" alt="" aria-hidden="true">
 </div>
 <div class="hero-shade"></div>
 <div class="hero-inner">
@@ -342,12 +340,6 @@ window.addEventListener('scroll', onScroll, { passive: true });
 window.addEventListener('resize', onScroll);
 onScroll();
 })();
-if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-document.querySelectorAll('.hero-media video').forEach(function (v) {
-v.removeAttribute('autoplay');
-v.pause();
-});
-}
 </script>
 </body>
 </html>
